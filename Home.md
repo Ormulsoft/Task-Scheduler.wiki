@@ -1,0 +1,8 @@
+Welcome to the Softeng-306-Group-15 wiki!
+# Project Definition & Research
+1. Requirements
+2. Limitations
+3. A* and DFS algorithms research
+4. A* and DFS algorithms comparison
+5. Frameworks/APIs/Libraries used 
+6. The class structure of the project.
