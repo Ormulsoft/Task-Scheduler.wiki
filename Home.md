@@ -1,6 +1,6 @@
 Welcome to the Softeng-306-Group-15 wiki!
 # Project Definition & Research
-[1. Requirements](https://github.com/Eugene-Bulog/Softeng-306-Group-15/wiki/Requirements)
+1. [Requirements](https://github.com/Eugene-Bulog/Softeng-306-Group-15/wiki/Requirements)
 2. Limitations
 3. A* and DFS algorithms research
 4. A* and DFS algorithms comparison
