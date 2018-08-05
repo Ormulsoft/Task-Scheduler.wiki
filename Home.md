@@ -4,5 +4,5 @@ Welcome to the Softeng-306-Group-15 wiki!
 2. Limitations
 3. A* and DFS algorithms research
 4. A* and DFS algorithms comparison
-5. Frameworks/APIs/Libraries used 
+5. [Frameworks/APIs/Libraries used](https://github.com/Eugene-Bulog/Softeng-306-Group-15/wiki/Frameworks-APIs-Libraries-used)
 6. The class structure of the project.
