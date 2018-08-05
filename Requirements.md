@@ -13,7 +13,6 @@ Everything else is up to our team to design and implement.
 ### Languages & Libraries
 * Must be implemented in JAVA
 * External libraries can be used but must be separated from our work
-* For parallelization, we have to use either Parallel Task or Pyjama
 ### OS
 Must work for both Linux and windows
 ### Interface
