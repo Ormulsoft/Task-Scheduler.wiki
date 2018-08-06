@@ -1,5 +1,3 @@
-# Algorithm
-
 This page details algorithm implementations that have been created, along with their inspiration and references.
 
 ## A* Algorithm
