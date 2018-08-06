@@ -1,5 +1,7 @@
 Our project currently operates with the below classes and package structure. We have used standard OO thinking to separate classes into packages based on their function/module.
 
+The Javadocs are available [here](https://eugene-bulog.github.io/Softeng-306-Group-15/).
+
 # alg Package
 This package contains the classes representing different algorithms. Each algorithm implements the Algorithm interface, for easy switching.
 ### alg.AStarAlgorithm Class implements alg.Algorithm
