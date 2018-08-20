@@ -1,4 +1,4 @@
-Our implementation of this project relies entirely on a Branch-and-Bound A* algorithm. This allows for extremely fast runtime, without the level of memory issues experienced by standard A*. Although it was not used in the final submission, we also developed a standard A* algorithm which was originally used (the classes related to A* are still included in the repo if needed for future use).
+Our implementation of this project relied primarily on a standard A* algorithm (adapted to the problem space) for the first milestone, but has been replaced by the DFS / BB A* algorithm. This is because it is more efficient in all regards (memory and computationally).
 
 # A* Algorithm
 Our A* implementation is based heavily on the work of Oliver Sinnen (see: Reducing the solution space of optimal task scheduling https://researchspace.auckland.ac.nz/handle/2292/30213). Thanks to Oliver's research, we were able to implement several pruning techniques to greatly reduce the search space and therefore improve both speed and resource use. The pruning techniques for this algorithm are: 
@@ -7,7 +7,12 @@ Our A* implementation is based heavily on the work of Oliver Sinnen (see: Reduci
 * Identical Tasks
 * Equivalent Schedules
 
-# BBA* Algorithm
+# DFS Algorithm (Branch and Bound A*)
+Our Branch and Bound A* algorithm started as a normal DFS algorithm but evolved when the cost function used for the default A* algorithm was assigned to it. This was based on the DFS algorithm in the slides, and also gained inspiration from the same resource detailed above. The pruning techniques used for this algorithm are:
+* Closed List
+* Processor Normalization
+* Identical Tasks
+* Equivalent Schedules
 
 # Pruning Techniques
 ## Closed List
@@ -21,3 +26,6 @@ Schedules that differ only on the arrangement of tasks which can be said to be "
 
 ## Equivalent Schedules
 Equivalent Schedule pruning discards states that have an "equivalent" i.e a state with the exact same finish time "shape" and earliest starting time on all processors for all free tasks (same scheduling horizon). If a state has one or more equivalents, and is NOT in topological order, it will be ignored, meaning that only equivalent states in topological order (one per set of equivalents) is explored, thereby reducing search space greatly on certain shaped graphs.
+
+## Fixed Task Order
+The fixed task order pruning technique has been implemented, but was deprecated due to its conflicting nature with the Equivalent Schedules pruning technique. Topological ordering of the tasks could not be guaranteed, and therefore they could not coexist.
