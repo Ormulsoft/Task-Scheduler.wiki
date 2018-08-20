@@ -35,4 +35,4 @@ Optional:
 —v visualise the search 
 <br>
 
-—o °Timm output file is named OUTPUT (default is INPUT—output.dot) 
+—o <OUTPUT> output file is named OUTPUT (default is INPUT—output.dot) 
