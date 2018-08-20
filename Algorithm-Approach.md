@@ -7,7 +7,7 @@ Our A* implementation is based heavily on the work of Oliver Sinnen (see: Reduci
 * Identical Tasks
 * Equivalent Schedules
 
-# DFS Algorithm
+# BBA* Algorithm
 
 # Pruning Techniques
 ## Closed List
