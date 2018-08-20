@@ -1,8 +1,15 @@
 Our implementation of this project relies primarily on a standard A* algorithm (adapted to the problem space), but reverts to a DFS algorithm when memory issues or a timeout are encountered. This allows for an extremely fast runtime (thanks to A*), while still retaining robustness due to DFS acting as a slower but less memory-hungry failsafe.
 
 # A* Algorithm
-Our A* implementation is based heavily on the work of Oliver Sinnen (see: Reducing the solution space of optimal task scheduling https://researchspace.auckland.ac.nz/handle/2292/30213). Thanks to Oliver's research, we were able to implement several pruning techniques to greatly reduce the search space and therefore improve both speed and resource use. These techniques are as follows:
+Our A* implementation is based heavily on the work of Oliver Sinnen (see: Reducing the solution space of optimal task scheduling https://researchspace.auckland.ac.nz/handle/2292/30213). Thanks to Oliver's research, we were able to implement several pruning techniques to greatly reduce the search space and therefore improve both speed and resource use. The pruning techniques for this algorithm are: 
+* Closed List
+* Processor Normalization
+* Identical Tasks
+* Equivalent Schedules
 
+# DFS Algorithm
+
+# Pruning Techniques
 ## Closed List
 During algorithm runs, a list of all "closed" states is kept. These are states whose children have either been fully explored or discarded, meaning the state is no longer of any use to explore. Any state about to be explored can be checked if it is on the closed list, and discarded if so.
 
@@ -14,5 +21,3 @@ Schedules that differ only on the arrangement of tasks which can be said to be "
 
 ## Equivalent Schedules
 Equivalent Schedule pruning discards states that have an "equivalent" i.e a state with the exact same finish time "shape" and earliest starting time on all processors for all free tasks (same scheduling horizon). If a state has one or more equivalents, and is NOT in topological order, it will be ignored, meaning that only equivalent states in topological order (one per set of equivalents) is explored, thereby reducing search space greatly on certain shaped graphs.
-
-# DFS Algorithm
