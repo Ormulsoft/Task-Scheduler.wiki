@@ -10,7 +10,7 @@ The AStarParallel class is a parent that invokes the AStarThread computation met
 
 The AStarThread runs the A* algorithm accessing the shared open / closed sets.
 
-# BB A* Parallelization
+# Branch and Bound Parallelization
 
 The Branch and Bound A* algorithm (named DFS in the code) has a parallel implementation using the Fork-Join framework provided by the Java API. The number of cores specified in the CLI is inputted into the thread pool constructor, which invokes an initial DFSTask. Every algorithm recursion generates as a new DFSTask object which and fired on an individual fork thread.
 
