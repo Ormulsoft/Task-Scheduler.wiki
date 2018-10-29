@@ -2,4 +2,4 @@ Our project currently operates with the class and package structure specified in
 
 The entry point is the io.Main class.
 
-The Javadocs are available [here](https://eugene-bulog.github.io/Softeng-306-Group-15/).
+The Javadocs are available [here](https://Ormulsoft.github.io/Task-Scheduler/).
